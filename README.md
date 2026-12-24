@@ -1,5 +1,7 @@
 # Decide your salary
 
+Live at [decidesalary.vercel.app](https://decidesalary.vercel.app).
+
 A planner for salaried people in India. You describe the job, the city and the life you want, and it works out the CTC that pays for it, then checks a real offer against that number.
 
 ## The flow
@@ -25,6 +27,8 @@ npm run dev
 ## Deploy it
 
 Any static host works. On Vercel, import the repository; it detects Vite and needs no settings or environment variables.
+
+The link preview picture is `public/share.png`. Its full address is written in `index.html`, so update the `og:` tags if the domain changes.
 
 ## Where things live
 
